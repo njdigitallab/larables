@@ -79,7 +79,7 @@
     padding-right: 32px;
     width: 256px;
     border: none;
-    border-radius: 50%;
+    border-radius: 8px;
     appearance: none;
     box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
 }
@@ -91,6 +91,7 @@
 
 .larables-search-button {
     position: absolute;
+    padding-top: 10px;
     padding-right: 8px;
     color: #6a7282;
 }

@@ -106,7 +106,7 @@ trait Actions
     public function getActionQueryArgs(string $action, string $actionRoute): array
     {
         $results = [];
-        $whitelist = [];
+        $whitelist = ['*'];
         $blacklist = [];
 
         $globalWhitelistMethod = 'getActionsQueryArgsWhitelist';
